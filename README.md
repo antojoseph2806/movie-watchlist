@@ -221,15 +221,15 @@ Frontend will run on `http://localhost:5173`
 ### Backend (`backend/.env`)
 ```env
 PORT=4000
-SUPABASE_URL=https://lcsjckxriunjfhbkspqp.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=sb_secret_Ldbjt0HqdeKBRMhBgKKmog_ou51Eaxd
-MDB_API_KEY=https://www.omdbapi.com/?apikey=3dc8d814&t=Inception
+SUPABASE_URL=your_supabase_url
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_role_key
+MDB_API_KEY=your_mdb_api
 ```
 
 ### Frontend (`frontend/.env`)
 ```env
-VITE_SUPABASE_URL=https://lcsjckxriunjfhbkspqp.supabase.co
-VITE_SUPABASE_ANON_KEY=sb_publishable__1QOiDVJ4XkMbIkRxPpURg_pvFDgjOI
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 VITE_BACKEND_URL=http://localhost:4000/api
 ```
 
